@@ -1,0 +1,419 @@
+<!-- ... existing code ... -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembagian Tugas Tim &amp; Konfigurasi Server</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+<!-- ... existing code ... -->
+        .clean-card:hover {
+            border-color: #94a3b8;
+            box-shadow: 0 12px 24px -10px rgba(15, 23, 42, 0.08);
+        }
+
+        /* Animasi Mengambang Halus untuk Ilustrasi */
+        @keyframes subtleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .float-illustration {
+            animation: subtleFloat 4.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-slate-900 selection:text-white">
+
+    <!-- Navigasi Atas Polos & Minimalis (Tanpa Nama Kelompok) -->
+    <nav class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-900"></span>
+                <span class="font-semibold tracking-tight text-slate-900 text-base">Struktur &amp; Infrastruktur</span>
+            </div>
+            <div class="flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#anggota" class="hover:text-slate-900 transition-colors">Anggota &amp; Tugas</a>
+                <a href="#simulasi-server" class="hover:text-slate-900 transition-colors">Server &amp; IP</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section (Tanpa Nama Kelompok + Ilustrasi Visual Kolaborasi & Infrastruktur) -->
+    <header class="py-16 sm:py-24 border-b border-slate-200/70 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Kolom Teks Kiri -->
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <div class="scroll-animate inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-slate-200 bg-slate-50 text-slate-600 text-xs font-medium tracking-wide uppercase mb-5">
+                        <span>Peran Teknis &amp; Dokumentasi</span>
+                    </div>
+
+                    <h1 class="scroll-animate text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-tight mb-5" style="transition-delay: 80ms;">
+                        Pembagian Tugas &amp; Infrastruktur Jaringan
+                    </h1>
+
+                    <p class="scroll-animate text-base sm:text-lg text-slate-500 max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal" style="transition-delay: 160ms;">
+                        Sinergi kerja terstruktur mencakup konfigurasi IP &amp; server, uji orisinalitas dokumen Turnitin, penyusunan laporan teknis, hingga desain materi presentasi.
+                    </p>
+
+                    <div class="scroll-animate mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-3" style="transition-delay: 240ms;">
+                        <a href="#anggota" class="px-5 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-medium hover:bg-slate-800 transition-colors">
+                            Lihat Pembagian Tugas
+                        </a>
+                        <a href="#simulasi-server" class="px-5 py-2.5 rounded-lg bg-white text-slate-700 border border-slate-300 text-sm font-medium hover:bg-slate-50 transition-colors">
+                            Simulasi Server &amp; IP
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Gambar / Ilustrasi SVG Modern Kanan -->
+                <div class="lg:col-span-6 scroll-animate from-right" style="transition-delay: 180ms;">
+                    <div class="rounded-2xl bg-slate-50 border border-slate-200 p-5 sm:p-7 float-illustration">
+                        <svg viewBox="0 0 520 320" class="w-full h-auto" role="img" aria-label="Ilustrasi Kolaborasi Tim IT, Server, Laporan dan Presentasi">
+                            <defs>
+                                <pattern id="heroGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.8"/>
+                                </pattern>
+                            </defs>
+                            <rect width="520" height="320" rx="12" fill="#ffffff" />
+                            <rect width="520" height="320" rx="12" fill="url(#heroGrid)" />
+
+                            <!-- Garis Penghubung Hub Pusat ke 4 Modul -->
+                            <path d="M 260 160 L 130 85" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+                            <path d="M 260 160 L 390 85" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+                            <path d="M 260 160 L 130 235" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+                            <path d="M 260 160 L 390 235" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 5"/>
+
+                            <!-- Hub Pusat: Core Workflow -->
+                            <circle cx="260" cy="160" r="42" fill="#0f172a" />
+                            <circle cx="260" cy="160" r="34" fill="none" stroke="#334155" stroke-width="1.5" />
+                            <rect x="246" y="148" width="28" height="10" rx="2" fill="#10b981"/>
+                            <rect x="246" y="162" width="28" height="10" rx="2" fill="#38bdf8"/>
+                            <circle cx="251" cy="153" r="1.5" fill="#0f172a"/>
+                            <circle cx="251" cy="167" r="1.5" fill="#0f172a"/>
+
+                            <!-- Modul Kiri Atas: Server & IP (Dwi) -->
+                            <g transform="translate(45, 35)">
+                                <rect width="160" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="14" y="16" width="36" height="52" rx="5" fill="#0f172a"/>
+                                <rect x="19" y="23" width="26" height="8" rx="1.5" fill="#1e293b"/>
+                                <circle cx="23" cy="27" r="1.8" fill="#10b981" class="led-fast"/>
+                                <rect x="19" y="36" width="26" height="8" rx="1.5" fill="#1e293b"/>
+                                <circle cx="23" cy="40" r="1.8" fill="#38bdf8" class="led-slow"/>
+                                <rect x="19" y="49" width="26" height="8" rx="1.5" fill="#1e293b"/>
+                                <circle cx="23" cy="53" r="1.8" fill="#10b981" class="led-fast"/>
+                                <text x="60" y="34" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">Server &amp; IP</text>
+                                <text x="60" y="49" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="9">192.168.10.1</text>
+                                <text x="60" y="63" fill="#64748b" font-family="Inter, sans-serif" font-size="9">Dwi • Jaringan</text>
+                            </g>
+
+                            <!-- Modul Kanan Atas: Turnitin Check (Rehan) -->
+                            <g transform="translate(315, 35)">
+                                <rect width="160" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="14" y="16" width="36" height="52" rx="5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+                                <path d="M 22 30 H 42 M 22 38 H 38 M 22 46 H 32" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="42" cy="54" r="9" fill="#10b981"/>
+                                <path d="M 38.5 54 L 41 56.5 L 46 51.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                <text x="60" y="34" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">Turnitin Check</text>
+                                <text x="60" y="49" fill="#2563eb" font-family="JetBrains Mono, monospace" font-size="9">Similarity OK</text>
+                                <text x="60" y="63" fill="#64748b" font-family="Inter, sans-serif" font-size="9">Rehan • Validasi</text>
+                            </g>
+
+                            <!-- Modul Kiri Bawah: Laporan Teknis (Krisna) -->
+                            <g transform="translate(45, 200)">
+                                <rect width="160" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="14" y="16" width="36" height="52" rx="5" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+                                <path d="M 21 28 H 43 M 21 36 H 43 M 21 44 H 37 M 21 52 H 33" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+                                <text x="60" y="34" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">Laporan Akhir</text>
+                                <text x="60" y="49" fill="#d97706" font-family="JetBrains Mono, monospace" font-size="9">DOCX / PDF</text>
+                                <text x="60" y="63" fill="#64748b" font-family="Inter, sans-serif" font-size="9">Krisna • Penulis</text>
+                            </g>
+
+                            <!-- Modul Kanan Bawah: Slide Presentasi PPT (Fajrus) -->
+                            <g transform="translate(315, 200)">
+                                <rect width="160" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="14" y="20" width="36" height="32" rx="4" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.2"/>
+                                <rect x="20" y="34" width="6" height="12" rx="1" fill="#9333ea"/>
+                                <rect x="29" y="28" width="6" height="18" rx="1" fill="#c084fc"/>
+                                <rect x="38" y="31" width="6" height="15" rx="1" fill="#7e22ce"/>
+                                <path d="M 26 52 L 22 62 M 38 52 L 42 62" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+                                <text x="60" y="34" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">Materi PPT</text>
+                                <text x="60" y="49" fill="#9333ea" font-family="JetBrains Mono, monospace" font-size="9">Slide Visual</text>
+                                <text x="60" y="63" fill="#64748b" font-family="Inter, sans-serif" font-size="9">Fajrus • Presentasi</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Bagian Anggota & Pembagian Tugas (Dengan Ilustrasi Visual Kaya di Setiap Kartu) -->
+    <section id="anggota" class="py-20 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="scroll-animate max-w-2xl mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+                    Pembagian Tugas Anggota
+                </h2>
+                <p class="mt-2 text-sm sm:text-base text-slate-500">
+                    Setiap anggota memiliki fokus kerja spesifik dengan visualisasi peran masing-masing untuk memastikan proyek berjalan akurat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Anggota 1: Dwi — Konfigurasi IP dan Server -->
+                <article class="scroll-animate clean-card rounded-2xl overflow-hidden flex flex-col justify-between" style="transition-delay: 60ms;">
+                    <div>
+                        <!-- Ilustrasi Visual Pekerjaan Dwi (Server Rack & IP) -->
+                        <div class="bg-slate-50 border-b border-slate-200/80 p-4">
+                            <svg viewBox="0 0 280 155" class="w-full h-auto rounded-lg" role="img" aria-label="Ilustrasi Konfigurasi IP dan Server oleh Dwi">
+                                <rect width="280" height="155" rx="8" fill="#ffffff"/>
+                                <!-- Avatar Karakter Teknisi Jaringan -->
+                                <circle cx="72" cy="58" r="22" fill="#e2e8f0"/>
+                                <path d="M 52 54 C 52 38, 92 38, 92 54" fill="#0f172a"/>
+                                <circle cx="72" cy="58" r="15" fill="#fed7aa"/>
+                                <circle cx="67" cy="56" r="1.8" fill="#0f172a"/>
+                                <circle cx="77" cy="56" r="1.8" fill="#0f172a"/>
+                                <path d="M 68 63 Q 72 66 76 63" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                <!-- Bahu / Kemeja Kerja -->
+                                <path d="M 42 125 C 42 92, 102 92, 102 125 Z" fill="#0f172a"/>
+                                <path d="M 65 96 L 72 110 L 79 96" fill="#10b981"/>
+
+                                <!-- Mini Server Rack di Sampingnya -->
+                                <rect x="135" y="24" width="115" height="106" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                                <rect x="145" y="36" width="95" height="22" rx="3" fill="#1e293b"/>
+                                <circle cx="155" cy="47" r="3" fill="#10b981" class="led-fast"/>
+                                <circle cx="165" cy="47" r="3" fill="#38bdf8" class="led-slow"/>
+                                <rect x="180" y="44" width="50" height="6" rx="1.5" fill="#334155"/>
+
+                                <rect x="145" y="66" width="95" height="22" rx="3" fill="#1e293b"/>
+                                <circle cx="155" cy="77" r="3" fill="#10b981" class="led-slow"/>
+                                <circle cx="165" cy="77" r="3" fill="#f59e0b" class="led-fast"/>
+                                <rect x="180" y="74" width="50" height="6" rx="1.5" fill="#334155"/>
+
+                                <rect x="145" y="96" width="95" height="22" rx="3" fill="#1e293b"/>
+                                <text x="192" y="110" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">IP: 192.168.10.1</text>
+
+                                <!-- Kabel Penghubung -->
+                                <path d="M 102 110 Q 118 110 135 80" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4" class="data-line-forward"/>
+                            </svg>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-semibold text-slate-900">Dwi</h3>
+                                <span class="font-mono text-xs text-slate-400">01</span>
+                            </div>
+                            <p class="text-sm font-medium text-emerald-700">
+                                Bagian Konfigurasi IP dan Server
+                            </p>
+                            <p class="mt-3 text-sm text-slate-500 leading-relaxed">
+                                Mengatur pengalamatan IP statis, subnetting, gateway, DNS, serta memastikan layanan server aktif dan terhubung ke jaringan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-5">
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono text-slate-500">
+                            <span>NET / SERVER</span>
+                            <span class="inline-flex items-center gap-1.5 text-emerald-600">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Aktif
+                            </span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Anggota 2: Rehan — Bagian Pengecekan Turnitin -->
+                <article class="scroll-animate clean-card rounded-2xl overflow-hidden flex flex-col justify-between" style="transition-delay: 140ms;">
+                    <div>
+                        <!-- Ilustrasi Visual Pekerjaan Rehan (Turnitin Similarity Check) -->
+                        <div class="bg-slate-50 border-b border-slate-200/80 p-4">
+                            <svg viewBox="0 0 280 155" class="w-full h-auto rounded-lg" role="img" aria-label="Ilustrasi Pengecekan Turnitin oleh Rehan">
+                                <rect width="280" height="155" rx="8" fill="#ffffff"/>
+                                <!-- Avatar Karakter Reviewer -->
+                                <circle cx="72" cy="58" r="22" fill="#dbeafe"/>
+                                <path d="M 52 52 C 54 36, 90 36, 92 52" fill="#1e293b"/>
+                                <circle cx="72" cy="58" r="15" fill="#fed7aa"/>
+                                <!-- Kacamata Pemeriksa -->
+                                <rect x="61" y="53" width="9" height="6" rx="1.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+                                <rect x="74" y="53" width="9" height="6" rx="1.5" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+                                <line x1="70" y1="56" x2="74" y2="56" stroke="#0f172a" stroke-width="1.3"/>
+                                <path d="M 68 64 Q 72 67 76 64" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M 42 125 C 42 92, 102 92, 102 125 Z" fill="#1d4ed8"/>
+
+                                <!-- Lembar Dokumen & Skor Similarity -->
+                                <rect x="138" y="22" width="96" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="150" y="34" width="44" height="16" rx="4" fill="#dbeafe"/>
+                                <text x="172" y="45" text-anchor="middle" fill="#1d4ed8" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">12% SIM</text>
+
+                                <line x1="150" y1="62" x2="220" y2="62" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="150" y1="74" x2="212" y2="74" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="150" y1="86" x2="218" y2="86" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="150" y1="98" x2="195" y2="98" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round"/>
+
+                                <!-- Lencana Centang Orisinalitas -->
+                                <circle cx="222" cy="116" r="16" fill="#10b981"/>
+                                <path d="M 215 116 L 220 121 L 229 111" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-semibold text-slate-900">Rehan</h3>
+                                <span class="font-mono text-xs text-slate-400">02</span>
+                            </div>
+                            <p class="text-sm font-medium text-blue-700">
+                                Bagian Pengecekan Turnitin
+                            </p>
+                            <p class="mt-3 text-sm text-slate-500 leading-relaxed">
+                                Melakukan uji kemiripan naskah (similarity check) melalui Turnitin untuk menjaga orisinalitas karya ilmiah dan sitasi.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-5">
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono text-slate-500">
+                            <span>PLAGIARISM CHECK</span>
+                            <span class="text-slate-600">Turnitin</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Anggota 3: Krisna — Pembuat Laporan -->
+                <article class="scroll-animate clean-card rounded-2xl overflow-hidden flex flex-col justify-between" style="transition-delay: 220ms;">
+                    <div>
+                        <!-- Ilustrasi Visual Pekerjaan Krisna (Pembuat Laporan) -->
+                        <div class="bg-slate-50 border-b border-slate-200/80 p-4">
+                            <svg viewBox="0 0 280 155" class="w-full h-auto rounded-lg" role="img" aria-label="Ilustrasi Pembuat Laporan oleh Krisna">
+                                <rect width="280" height="155" rx="8" fill="#ffffff"/>
+                                <!-- Avatar Karakter Penulis Laporan -->
+                                <circle cx="72" cy="58" r="22" fill="#fef3c7"/>
+                                <path d="M 52 55 C 50 37, 94 37, 92 55" fill="#0f172a"/>
+                                <circle cx="72" cy="58" r="15" fill="#fed7aa"/>
+                                <circle cx="67" cy="56" r="1.8" fill="#0f172a"/>
+                                <circle cx="77" cy="56" r="1.8" fill="#0f172a"/>
+                                <path d="M 68 63 Q 72 66 76 63" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M 42 125 C 42 92, 102 92, 102 125 Z" fill="#b45309"/>
+
+                                <!-- Halaman Laporan Tersusun -->
+                                <rect x="142" y="26" width="96" height="106" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+                                <rect x="134" y="20" width="96" height="106" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <rect x="146" y="32" width="52" height="8" rx="2" fill="#d97706"/>
+                                <line x1="146" y1="50" x2="216" y2="50" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="146" y1="60" x2="210" y2="60" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="146" y1="70" x2="216" y2="70" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="146" y1="80" x2="198" y2="80" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+
+                                <!-- Ikon Pena / Penyusunan -->
+                                <g transform="translate(205, 86) rotate(35)">
+                                    <rect x="0" y="0" width="9" height="32" rx="2" fill="#0f172a"/>
+                                    <polygon points="0,32 9,32 4.5,40" fill="#f59e0b"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-semibold text-slate-900">Krisna</h3>
+                                <span class="font-mono text-xs text-slate-400">03</span>
+                            </div>
+                            <p class="text-sm font-medium text-amber-700">
+                                Pembuat Laporan
+                            </p>
+                            <p class="mt-3 text-sm text-slate-500 leading-relaxed">
+                                Menyusun dokumentasi teknis, sistematika penulisan, analisis hasil konfigurasi, serta kesimpulan akhir proyek.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-5">
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono text-slate-500">
+                            <span>DOCUMENTATION</span>
+                            <span class="text-slate-600">Laporan</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Anggota 4: Fajrus — Bagian PPT -->
+                <article class="scroll-animate clean-card rounded-2xl overflow-hidden flex flex-col justify-between" style="transition-delay: 300ms;">
+                    <div>
+                        <!-- Ilustrasi Visual Pekerjaan Fajrus (Bagian PPT) -->
+                        <div class="bg-slate-50 border-b border-slate-200/80 p-4">
+                            <svg viewBox="0 0 280 155" class="w-full h-auto rounded-lg" role="img" aria-label="Ilustrasi Pembuatan Slide PPT oleh Fajrus">
+                                <rect width="280" height="155" rx="8" fill="#ffffff"/>
+                                <!-- Avatar Karakter Presenter -->
+                                <circle cx="72" cy="58" r="22" fill="#f3e8ff"/>
+                                <path d="M 52 53 C 53 36, 91 36, 92 53" fill="#1e293b"/>
+                                <circle cx="72" cy="58" r="15" fill="#fed7aa"/>
+                                <circle cx="67" cy="56" r="1.8" fill="#0f172a"/>
+                                <circle cx="77" cy="56" r="1.8" fill="#0f172a"/>
+                                <path d="M 68 63 Q 72 66 76 63" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M 42 125 C 42 92, 102 92, 102 125 Z" fill="#6b21a8"/>
+
+                                <!-- Layar Slide Presentasi PPT -->
+                                <rect x="130" y="24" width="122" height="78" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+                                <rect x="130" y="24" width="122" height="16" rx="6" fill="#7e22ce"/>
+                                <circle cx="140" cy="32" r="2" fill="#ffffff"/>
+                                <circle cx="147" cy="32" r="2" fill="#e9d5ff"/>
+
+                                <!-- Grafik Batang di Dalam Slide -->
+                                <rect x="144" y="68" width="12" height="22" rx="2" fill="#c084fc"/>
+                                <rect x="162" y="56" width="12" height="34" rx="2" fill="#9333ea"/>
+                                <rect x="180" y="48" width="12" height="42" rx="2" fill="#6b21a8"/>
+
+                                <!-- Teks Poin di Slide -->
+                                <line x1="202" y1="54" x2="240" y2="54" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="202" y1="66" x2="234" y2="66" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="202" y1="78" x2="238" y2="78" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round"/>
+
+                                <!-- Penyangga Layar Presentasi -->
+                                <line x1="191" y1="102" x2="191" y2="122" stroke="#64748b" stroke-width="2.5"/>
+                                <line x1="173" y1="128" x2="191" y2="122" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="209" y1="128" x2="191" y2="122" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-semibold text-slate-900">Fajrus</h3>
+                                <span class="font-mono text-xs text-slate-400">04</span>
+                            </div>
+                            <p class="text-sm font-medium text-purple-700">
+                                Bagian PPT
+                            </p>
+                            <p class="mt-3 text-sm text-slate-500 leading-relaxed">
+                                Merancang materi presentasi (PPT) yang ringkas, visual, dan informatif untuk pemaparan hasil kerja.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-5">
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono text-slate-500">
+                            <span>PRESENTATION</span>
+                            <span class="text-slate-600">Slide Deck</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Visualisasi & Animasi Konfigurasi IP & Server (Tugas Dwi) -->
+    <section id="simulasi-server" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
+<!-- ... existing code ... -->
+    </section>
+
+    <!-- Footer Polos (Tanpa Nama Kelompok) -->
+    <footer class="py-8 border-t border-slate-200 bg-slate-50 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="font-medium text-slate-700">Dwi • Rehan • Krisna • Fajrus</p>
+            <p class="mt-1">Konfigurasi IP &amp; Server • Pengecekan Turnitin • Laporan • Materi PPT</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript: Animasi Scroll Dua Arah & Simulasi Konfigurasi IP Server -->
+<!-- ... existing code ... -->
